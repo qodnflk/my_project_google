@@ -11,3 +11,11 @@
 - 상단 nav에 메뉴 아이콘, 프로필이미지
 - 전체적인 font디자인
 - search창을 눌렀을때 생기는 border제거하기, 크기조절
+
+2026-01-01
+- Footer부분에 Responsive랑 Gird 구현함(아직 부족)
+- input클릭하면 border부분 없어지게 함 (border :none)
+
+*개선할 점 
+- Responsive, Grid부분이 아직 미흡 연습필요
+- font나 Desgin에대해 알아보고 연습해볼 필요가있음 
