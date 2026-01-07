@@ -19,3 +19,10 @@
 *개선할 점 
 - Responsive, Grid부분이 아직 미흡 연습필요
 - font나 Desgin에대해 알아보고 연습해볼 필요가있음 
+
+2026-01-07
+- input를 눌렀을때 border부분의 선을 없앨려면
+  ```
+  outline : none; 
+  ```
+  을 입력하면 된다.
